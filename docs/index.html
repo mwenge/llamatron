@@ -666,7 +666,7 @@ html[data-theme="dark"]{--on-accent:#141008;--paper:#0E0F0D;--sheet-line:rgba(23
 <input type="file" id="fileData" multiple hidden>
 
 <script src="files.js"></script>
-<script src="llamatron_insides.json"></script>
+<script src="default_notebook.json"></script>
 <script>
 "use strict";
 (function(){
@@ -2077,9 +2077,9 @@ function migrateLegacy(lib){
 function initLibrary(){
   let lib=readLib();
 	if(!lib) {
-		lib = default_notebook;
-		writeLib(default_notebook); 
-    localStorage.setItem(nbKey("llamatron_notebook"), JSON.stringify(llamatron_notebook));
+		lib = initial_notebooks;
+		writeLib(initial_notebooks); 
+    localStorage.setItem(nbKey("default_notebook"), JSON.stringify(default_notebook));
   }
   const cur=(lib.current && lib.notebooks.some(n=>n.id===lib.current)) ? lib.current : lib.notebooks[0].id;
   applyNotebook(cur);

@@ -1,6 +1,6 @@
-const default_notebook = {"notebooks":[{"id":"llamatron_notebook","name":"Llamatron: The Insides","updated":1789329739588}],"current":"llamatron_notebook"}
+const initial_notebooks = {"notebooks":[{"id":"default_notebook","name":"Llamatron: The Insides","updated":1789329739588}],"current":"default_notebook"}
 
-const llamatron_notebook = 
+const default_notebook = 
 {
     "v": 2,
     "name": "Llamatron: The Insides",
